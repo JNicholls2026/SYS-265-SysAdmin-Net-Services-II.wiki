@@ -111,4 +111,8 @@ Add Server:
 
 james.nicholls-adm:
 
-This account was already created completely minimally to join gthe ad server to mgmt but now I can fully configure it
+This account was already created completely minimally to join the ad server to mgmt but now I can fully configure it
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/32db98be-581d-46aa-8a9d-308c939ba5de)
+
+james.nicholls:
