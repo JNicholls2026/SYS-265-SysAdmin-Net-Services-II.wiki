@@ -1,0 +1,27 @@
+### Configuring web01-james
+
+Net Config:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/6102db36-3db9-48e5-bcee-3aca5c6be80c)
+
+Hostname Change:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/f9595726-b186-4216-8a8a-7dced1045c46)
+
+DNS Records:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/143d998c-8ad5-4ca2-95ec-501b4fb9eedf)
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/515826b7-e3fc-456e-997e-5f23104530ba)
+
+### Configuring SNMP
+
+Enabling Service in pfsense:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/e4df7c36-2d95-4a7c-ac9e-a4d9973fc386)
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/15819a80-2fb4-4a41-86ab-d21749d46770)
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/27780962-20ef-454e-ab85-e4f21b5146b0)
+
+Restart SNMP:
