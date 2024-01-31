@@ -113,6 +113,54 @@ james.nicholls-adm:
 
 This account was already created completely minimally to join the ad server to mgmt but now I can fully configure it
 
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/ccec8809-72a9-42c2-add3-74026756df94)
+
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/32db98be-581d-46aa-8a9d-308c939ba5de)
 
 james.nicholls:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/87297fd2-0628-442c-925b-b0d025e56756)
+
+### Setting Up DNS
+
+Reverse Lookup Zone:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/06cf4893-6ade-44de-8218-4da76a8cc0e8)
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/ea5d16f0-e6de-4e5b-b553-ce63ddab8222)
+
+Lookup Zones:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/c53718e8-8103-4425-80f7-48a6248d6c08)
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/dbef5a51-7620-4097-bcae-037f45eb7405)
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/979c0ad2-cf1f-4345-aa6f-8d126e724661)
+
+### Domain Changes
+
+Joining wks01 to Domain:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/fc1e929a-d410-442c-9663-b87ee956cd29)
+
+### Deliverable 1:  Invoke powershell on mgmt01 and query the active directory for your three Windows computers:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/abce55d4-bb71-4c9b-ae5f-8de713e51628)
+
+### Deliverable 2:  Enumerate your two named Domain Users (adjust filter for your name)
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/145148f8-4ab2-4eb9-ad95-f46e1047ad4d)
+
+### Deliverable 3:  Print your DNS Server address and DNS A Records.
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/c99ba38b-8ca8-43a4-b19b-7c25dd7e3769)
+
+### Deliverable 4:  Check the first 3 hops of your route.  Your network route should go through fw01's LAN interface(10.0.5.2) to the WAN default gateway 10.0.17.2 and then out through the CYBER.LOCAL default gateway on the 192.168.4.0/24 Network.  You can use the powershell or the traditional tracert method.  Provide a screenshot.
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/cfa5b79a-af92-45b0-b348-6d0b35d31886)
+
+### Deliverable 5:  Deliverable 3 asked for A records.  Figure out how to enumerate all the PTR records.  Provide the command and output ptr records.  Here's what the output should look like:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/a3af481f-1bd2-49ed-856f-b89e46cb2c92)
+
+### Deliverable 6:  Tech Journal - This is similar to last term. This week’s journal should include a course journal page for SYS265 that has an initial entry, and include your notes from your environment configuration (in far more detail than the example). Make sure you include a list of at least 3 terms or topics from the lecture or lab that you want to learn more about, and your research results. Be sure to add your instructor’s GitHub account as a collaborator if your wiki is not public. 
