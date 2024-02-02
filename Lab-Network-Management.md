@@ -32,3 +32,14 @@ Restart SNMP:
 
 ### Configure nmon01-james
 
+Net config:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/3bf874c5-9b20-4824-9509-0b70dbbe7e8e)
+
+Hostname:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/2997568a-acd2-4306-b221-fa1cabd976e5)
+
+SSH:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/34ffe5dc-ecaf-4aac-8e12-0e28137b7d3d)
