@@ -16,6 +16,8 @@ DNS Records:
 
 ### Configuring SNMP
 
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/53ceda9c-27f1-4f07-8cfa-a12e8d1f97e9)
+
 Enabling Service in pfsense:
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/e4df7c36-2d95-4a7c-ac9e-a4d9973fc386)
@@ -25,3 +27,8 @@ Enabling Service in pfsense:
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/27780962-20ef-454e-ab85-e4f21b5146b0)
 
 Restart SNMP:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/d10c7fa6-505e-4a23-8f10-ebf53ff0efcd)
+
+### Configure nmon01-james
+
