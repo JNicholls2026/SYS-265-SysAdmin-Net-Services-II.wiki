@@ -50,7 +50,7 @@ Installing SNMP:
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/9e0485dc-e216-425c-af12-1825fcb6c5bd)
 
-Deliverable 1.  Take a screenshot of the output that shows some of the SNMP values from fw01 (note the nslookup to make sure of the hostname):
+**Deliverable 1.  Take a screenshot of the output that shows some of the SNMP values from fw01 (note the nslookup to make sure of the hostname):**
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/b2b1bc77-7e7d-4622-9503-54ffe93b08e2)
 
@@ -82,3 +82,71 @@ Enabling port 161/UDP:
 SNMPD Status:
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/8c4841ba-3808-45b8-8ea0-16513b509cca)
+
+**Deliverable 2.  Provide the output from the following command run on nmon01.**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/b6eee97f-b3d0-44bf-b615-9beaefa879f8)
+
+### SetUp SNMP on Windows Boxes
+
+ad01-james:
+
+Features:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/3931fb4b-18ec-4d54-8d28-688b71ac6662)
+
+Install:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/1d44f812-c314-44a7-9d75-334f4b573a2a)
+
+mgmt01-james:
+
+Features:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/9ba78ad1-3693-4ce0-884c-02964f8cab6e)
+
+Install:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/5cbfe1a0-3f7c-449c-9973-b958220a22db)
+
+Enable Remote Management on ad01-james
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/0e9152d2-32bb-4e5e-91a6-93f0dccdeb3d)
+
+Error:(As Expected)
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/a334fdae-9be3-4f96-b329-2afbe9e99d20)
+
+Editing Firewall Rule:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/b0ad315f-a0b3-419a-b4c3-c7c7c70c72bc)
+
+No More Error:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/3a1f099e-1d81-48a4-a6e0-47b44c6e10b9)
+
+SNMP Service Properties Change:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/6772b258-765a-4b74-b84a-2d8511f7fc7b)
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/4cfb9613-9b45-4a46-aa89-7cc6cdd4c469)
+
+Restarting SNMP:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/36df9b06-8692-43c6-b46c-03359474bc01)
+
+Query ad01-james from nmon01-james:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/44dda445-3bf5-4ee8-83a5-34b3e7af4061)
+
+**Deliverable 3.  Provide the output of the SNMP system values on ad01 with the following command**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/9e4c5e76-9a11-4910-a593-0de4403e0346)
+
+### Capturing snmp packets nmon01->web01
+
+Deliverable 4.  Provide a screenshot from the tcpdump session on web01 that shows the clear text community string.  Remember, anyone in a position to grab packets between nmon01 and the target can see this string.
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/f2ad9ad0-c53e-45f3-9621-aa8eb59dd3fb)
+
+**Deliverable 5. Further Research**
