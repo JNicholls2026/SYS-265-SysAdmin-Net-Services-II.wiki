@@ -77,3 +77,19 @@ Step 2/3:
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/0b043e10-93dc-47cd-bdf3-533722071657)
 
 Docker Images:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/0a9fb8ca-1330-42f9-8382-a182aa0f3c31)
+
+### Docker Arch Linux Container
+The following commands will:
+   1. Print out the current version of Ubuntu on docker01.
+
+   2. Print out the current version of docker01's Linux kernel.
+
+   3. Invoke a container of the stored Ubuntu image as well as an interactive bash command prompt.
+
+   4. Print out the kernel being used by the Ubuntu container.
+
+**Deliverable 7.  Provide a screenshot below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/512a61a4-4e3b-4bcd-8dba-e9b77b731064)
