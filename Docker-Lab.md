@@ -23,3 +23,7 @@ DNS Config:
 **Deliverable 1.  Screenshot showing PuTTY or PowerShell SSH session from mgmt01 (use hostname, not IP address).  Elevate to root using sudo -i and within the session, ping champlain.edu.**
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/affef9b3-72c4-492b-a8ad-6e7f114b897a)
+
+### Install Docker
+
+Update:
