@@ -5,3 +5,7 @@
 ### [[Module 03 - Network Management Group Project]]
 
 ### [[Module 04 - Linux Containers]]
+
+### [[Module 05 - Git Deep Dive and Securing SSH]]
+
+### [[Module 06 - Automation]]
