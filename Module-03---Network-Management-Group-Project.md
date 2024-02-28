@@ -2,9 +2,9 @@
 
 I worked with:
 
-### [Jack Clark](https://github.com/jack-champlain)
+### Jack Clark
 
-### [Joseph Mayfield](https://github.com/JosephMayfield)
+### Joseph Mayfield
 
 ## Group Repository:
 
