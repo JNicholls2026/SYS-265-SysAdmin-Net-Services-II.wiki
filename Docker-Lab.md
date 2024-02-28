@@ -1,10 +1,18 @@
 ### Networking Setup
 
+Frequently Used Docker Commands:
+
+docker ps - displays all running docker containers
+
+docker run - creates running containers from images to run commands inside
+
 Setting up LAN Adapter:
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/d2d67176-2b96-4633-b2c9-065eff10adf5)
 
 Netplan Setup:
+
+Configuring the networking in ubuntu is annoying but not too bad once your used to it, it is alot like nmtui with it all being typed out
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/0cc71ec8-6502-4ed4-9843-0c231a27e222)
 
@@ -13,6 +21,8 @@ Hostname Change:
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/5c6b3fa9-db66-4883-8a0c-1c49c01daf00)
 
 New Sudo User:
+
+I had to use adduser command rather than the useradd we have been using, it works in ubuntu but causes issues
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/801963d5-63f5-4bd4-b094-118eb562c23c)
 
@@ -93,3 +103,44 @@ The following commands will:
 **Deliverable 7.  Provide a screenshot below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?**
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/512a61a4-4e3b-4bcd-8dba-e9b77b731064)
+
+### Docker Web Application
+
+Docker Run Command:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/78547357-01fc-49b3-9920-15eddb4fa906)
+
+**Deliverable 8.  Research the docker run command.  What does the -d and -P mean?**
+
+-d means to detatch, it allows the container to run in the background without taking up the terminal
+
+-P means to publish, it allows you to publish all exposed ports on host interfaces
+
+### Docker Networking
+
+**Deliverable 9.  Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/ee3baae7-31aa-4896-a829-00f4be3919ed)
+
+Stopping the Test App:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/49c78707-d43f-4918-b294-45bbdf3fee5c)
+
+### Dockerized Wordpress
+
+docker-compose.yml:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/085e537f-d4ad-4236-8ee4-d69987b6d9c0)
+
+
+docker-compose up -d:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/abb31d2e-e0dd-4429-9034-12276199aa0b)
+
+SUCCESS:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/61e83358-ac85-4412-a19f-d49497a6ff42)
+
+**Deliverable 10.  Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address.**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/035d1475-a11a-4883-8cdb-e98c8e9af0eb)
