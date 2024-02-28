@@ -2,10 +2,11 @@
 
 Frequently Used Docker Commands:
 
+```
 docker ps - displays all running docker containers
 
 docker run - creates running containers from images to run commands inside
-
+```
 Setting up LAN Adapter:
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/d2d67176-2b96-4633-b2c9-065eff10adf5)
