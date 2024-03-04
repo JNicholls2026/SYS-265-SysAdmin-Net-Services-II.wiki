@@ -1,5 +1,16 @@
 # Git and Linux SSH Script Lab
 
+Necessary Git Commands:
+```
+git add . (adds all new files to the staging area)
+
+git commit (records changes made to files to a local repo)
+
+git push (After commiting, you can run this to send them to your repository)
+
+git pull (updates your local repo to what is in the external repo 
+```
+
 **Sensitive information such as passwords, SSH Private Keys are frequently exposed by inattentive repository owners. Anything other than sample, non-production passwords should not be used or documented.  Private keys should also be left out of even private repositories.**
 **#SecOps**
 
@@ -94,3 +105,17 @@ Deliverable 2.  Provide a screenshot similar to the one below
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/a3cbd96a-ac70-427a-86a0-c17e3e1fef2d)
 
 ### Hardening Script
+
+**Synchronize Repo on docker01**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/6eeab480-420e-459d-92f8-1e411be05c18)
+
+**Deliverable 8.  Provide a screenshot, showing the passwordless login.**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/ac678b5b-ca36-4c57-ada2-4f213b3e4168)
+
+**Deliverable 9.  Cat the script syntax, show a test running of your script on docker01, and the passwordless ssh login from web01 (similar to the one above).**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/4b0e8281-d2cd-4c53-adbf-57eb1c467e4a)
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/4fd9a0d8-6bdc-4a5b-95bc-0c48a48a874f)
