@@ -9,3 +9,5 @@
 ### [[Module 05 - Git Deep Dive and Securing SSH]]
 
 ### [[Module 06 - Automation]]
+
+### [[Module 07 - Active Directory]]
