@@ -1,6 +1,6 @@
 ad01-james: 10.0.5.5
 
-afs01-james: 10.0.5.15
+fs01-james: 10.0.5.15
 
 ansible01-james: 10.0.5.91
 
