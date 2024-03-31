@@ -13,3 +13,5 @@
 ### [[Module 06 - Automation]]
 
 ### [[Module 07 - Active Directory]]
+
+### [[Module 08 - Advanced File Services]]
