@@ -99,6 +99,10 @@ sudo apt install ansible sshpass python3-paramiko
 
 **Deliverable 3.  Provide a screenshot similar to the one below, indicating a successful ansible installation:**
 
+```
+ansible --version
+```
+
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/0cb20bd9-4373-4c51-b2d2-09c0904c302f)
 
 ### SSH Keys
@@ -113,8 +117,58 @@ vim /etc/sudoers.d/sys265
 
 I had to install vim on rocky
 
+As the deployer user on controller, create an RSA keypair with a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible1 and ansible2.
+
+**KeyGen:**
 ```
 eval $(ssh-agent)
 
 ssh-add -t 14400
 ```
+
+**ssh-copy-id:**
+```
+ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@10.0.5.91
+
+ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@10.0.5.91
+```
+
+Successful SSH without password:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/d4636a70-94d5-4143-88a2-b4a4f3e1012e)
+
+**Deliverable 4.  Demonstrate passwordless ssh with rsa authentication to both ansible1 and ansible2 from the controller.  Provide a screenshot similar to the one below that shows passwordless authentication and then passwordless elevation to root on each system.**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/d21a5e29-d56d-4752-a23e-f56318cccafc)
+
+### First run
+
+Setup the following directory hierarchy and inventory file on controller-yourname.  The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS.  Run the first ansible ping. 
+
+I ran into issues echoing into inventory.txt so I sudo -i into root and then ran it again while writing the absolute path since I was now a different user
+
+```
+pwd (should return /home/deployer)
+
+mkdir -p ansible/roles
+
+cd ansible/
+
+echo ansible01-james >> inventory.txt
+
+echo ansible02-james >> inventory.txt
+
+cat inventory.txt (Quality Assurance)
+
+ansible all -m ping -i inventory.txt
+```
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/72bad1ba-c464-40e9-a1ff-2bf8621c64ca)
+
+Try a few ad-hoc operating system commands similar to the use of id below
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/78dd5fc0-932d-4797-83f2-a0d629e6b93e)
+
+**Deliverable 5.  Provide a screenshot of one of your executed commands (not id)**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/8d0277f8-3082-4ae7-bd51-8ac6ad2a4d39)
