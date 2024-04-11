@@ -172,3 +172,21 @@ Try a few ad-hoc operating system commands similar to the use of id below
 **Deliverable 5.  Provide a screenshot of one of your executed commands (not id)**
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/8d0277f8-3082-4ae7-bd51-8ac6ad2a4d39)
+
+Update your inventory to categorize your ansible2 host by type.  Then test ping against just the hosts under the [webmin] tag
+
+```
+ansible webmin -m ping -i inventory.txt
+```
+
+### webmin playbook installation
+
+```
+ansible-galaxy install semuadmin.webmin -p roles/
+
+ls roles/
+```
+
+### Login to webmin as root@ansible02-james
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/74eba20f-4c44-4760-a6dc-79f64e732856)
