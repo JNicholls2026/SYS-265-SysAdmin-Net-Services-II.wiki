@@ -16,4 +16,6 @@
 
 ### [[Module 08 - Advanced File Services]]
 
-### [[Module 09 - Final Project]]
+### [[Module 09 - Network Storage Project]]
+
+### [[Module 10 - Final Project]]
