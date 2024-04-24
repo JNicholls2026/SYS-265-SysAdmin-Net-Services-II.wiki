@@ -189,4 +189,90 @@ ls roles/
 
 ### Login to webmin as root@ansible02-james
 
+**Deliverable 6.  Provide a screenshot that shows some aspect of Webmin's logged-in interface like the one shown below:**
+
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/74eba20f-4c44-4760-a6dc-79f64e732856)
+
+### Ansible Galaxy
+
+Head over to galaxy.ansible.com and spend some time looking for roles that are built for CentOS, Redhat or EL version 7.
+
+
+```
+ansible-galaxy role install mauromedda.ansible_role_git
+```
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/afe8ae87-3cb3-485a-af71-2aa4c2f4b24f)
+
+**Deliverable 7:  Deploy a different role to ansible1.  Provide a screenshot of your successful playbook execution**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/f7f2a750-0b85-4e5a-8be0-1061565ae59c)
+
+**Deliverable 8:  Provide a screenshot of your new service functionality from a remote client perspective.**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/fef52e78-ed86-460b-b4d5-15e911c870c6)
+
+### Windows Automation
+
+In Systems Administration 1, we explored the basics of Linux automation with Ansible. We will now see how Windows Administration can be achieved using the same framework.
+
+### Preparing MGMT01 for Ansible
+
+If for some reason, OpenSSH is not installed, one would install it in the following manner from an administrative powershell prompt: (Wasn't Installed for me)
+
+The lab guide is outdated, download from here:
+
+https://github.com/PowerShell/Win32-OpenSSH/releases
+
+Successful Install:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/2fcf7890-a0af-4c03-bba2-eeb9733143ef)
+
+Set Startup to Automatic:
+
+```
+&sc.exe config sshd start= auto
+
+&sc.exe config ssh-agent start= auto
+```
+
+start ssh:
+
+```
+&sc.exe start sshd
+
+&sc.exe start ssh-agent
+```
+
+Open Port 22:
+
+```
+netsh advfirewall firewall add rule name="Open Port 22" dir=in action=allow protocol=TCP localport=22
+```
+
+### Set Powershell to be the Default Shell for SSH
+
+```
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
+
+### SSH into MGMT01
+
+**Deliverable 9.  Provide a screenshot that shows a successful ssh login to a powershell prompt from controller to mgmt01 similar to the one below.**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/23f5a6bd-708b-4167-b65b-bf0a6b45aa2c)
+
+Update your inventory file to add a new group called windows with mgmt01-yourname as the host in that group.  Also include the variables associated with that group [windows:vars].
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/bda1e55d-e150-430c-ba79-187616cbf4ef)
+
+**Deliverable 10.  Provide a screenshot similar to the one below that shows a successful win_ping from controller to mgmt01.**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/5ecd9459-6ff2-4c6d-9c31-9a4aaee6abf8)
+
+Add wks1 to your inventory under the windows category and rerun the win_ping.
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/09cd4971-421f-4b21-a09b-b40a9de12c78)
+
+You will likely get the following common error:
