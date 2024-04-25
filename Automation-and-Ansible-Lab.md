@@ -275,4 +275,20 @@ Add wks1 to your inventory under the windows category and rerun the win_ping.
 
 ![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/09cd4971-421f-4b21-a09b-b40a9de12c78)
 
-You will likely get the following common error:
+**Deliverable 11.  Rerun the playbook with successful pings on wks1 and mgmt1 similar to the one below**
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/19428cd4-7a41-4135-a9e6-fc1041717f5d)
+
+### Software deployment using win_chocolatey
+
+Construct a new playbook within the roles directory called windows_software.yml.  This is a simple playbook that uses built-in ansible functionality as opposed to a downloaded role.  The list of tasks below will use a module called [win_chocolatey](https://chocolatey.org/) which is a package manager for Windows similar to apt-get or yum that is becoming more popular in enterprises.
+
+.yml file:
+
+![image](https://github.com/JNicholls2026/SYS-265-SysAdmin-Net-Services-II/assets/114191684/0e8bc5d5-17ca-4e82-80af-38811e264f1a)
+
+Installing Chocolatey Manually:
+
+```
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+```
